@@ -2,7 +2,7 @@
 
 A form builder for Vue 3. Describe a form in plain English and AI builds it, or design it with drag and drop. Then test it in a live preview with working validation and export it as a JSON schema or as a ready-to-use Vue component.
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** https://ai-form-builder-gray.vercel.app/
 
 ## Features
 
